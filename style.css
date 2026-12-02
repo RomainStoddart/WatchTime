@@ -6,8 +6,9 @@
   --accent: #000;
   --accent-dark: #333;
 }
-body { background: var(--paper); color: var(--ink); font-family: "Trebuchet MS", Verdana, sans-serif; }
-h1, h2, h3, h4, h5 { font-family: Georgia, "Times New Roman", serif; }
+body { background: var(--paper); color: var(--ink); font-family: "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, h4, h5 { font-family: "Segoe UI", Arial, sans-serif; font-weight: 700; }
+#episodes { font-family: "Courier New", monospace; }
 a { color: var(--accent-dark); }
 
 .app-header { background: var(--ink); color: var(--paper); border-bottom: 6px double #fff; }
