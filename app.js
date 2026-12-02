@@ -150,7 +150,7 @@ function drawChart(sel) {
   ctx.font = '12px sans-serif'; ctx.textAlign = 'center';
   keys.forEach((k, i) => {
     const bh = bySeason[k].n / max * h, x = pad + i * w + 4, y = pad + h - bh;
-    ctx.fillStyle = sel === 'all' || sel === k ? '#0d6efd' : '#b8c4d9';
+    ctx.fillStyle = sel === 'all' || sel === k ? '#b8452a' : '#d9cdb8';
     ctx.fillRect(x, y, w - 8, bh);
     ctx.fillStyle = '#000';
     ctx.fillText(bySeason[k].n, x + (w - 8) / 2, y - 4);
